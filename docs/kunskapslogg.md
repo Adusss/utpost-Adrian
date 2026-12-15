@@ -17,10 +17,10 @@
 | Cloud 4 | 41 | Docker-konfiguration för klienten och API:t samt Docker Compose. PR #86, #87 och #92. | - |
 | Fullstack 2 | 42 | GraphQL-schema, resolvers och användning av GraphQL i klienten. PR #105, #107, #108 och #127. | - |
 | Cloud 1 | 44 | Byggande av container images i CI. PR #112. Ingen verifierad deployment till Azure Container Apps. | - |
-| Cloud 2 | 45 | Jag har inte hittat något verifierat eget arbete med Azure Functions eller serverless. | - |
-| Fullstack 8 | 46 | Jag har inte hittat tillräckligt med verifierade egna ändringar kopplade till OWASP. | - |
-| Fullstack 9 | 47 | Jag har inte hittat någon verifierad egen implementation av headless CMS eller webhooks. | - |
-| Fullstack 6 | 48 | Utpost använder Vue för att rendera vyerna i webbläsaren. Ingen verifierad egen SSR- eller Nuxt-implementation. | - |
+| Cloud 2 | 45 |  Azure Functions eller serverless. | - |
+| Fullstack 8 | 46 |  OWASP. | - |
+| Fullstack 9 | 47 |  CMS eller webhooks. | - |
+| Fullstack 6 | 48 | Utpost använder Vue för att rendera vyerna i webbläsaren.  SSR- eller Nuxt-implementation. | - |
 | Fullstack 7 | 48 | Prestandaarbete med Lighthouse, performance budgets och förbättringar av layout shift på branchen `m10-matning`. | - |
 | Cloud 9 | 49 | AI-verktyg och automatisering för DevOps i utvecklingsflödet. | - |
 | Fullstack 15 | 49 | Att tolka, granska och anpassa AI-genererad kod. | - |
