@@ -23,8 +23,8 @@
 | Fullstack 6 | 48 | Utpost använder Vue för att rendera vyerna i webbläsaren.  SSR- eller Nuxt-implementation. | - |
 | Fullstack 7 | 48 | Prestandaarbete med Lighthouse, performance budgets och förbättringar av layout shift på branchen `m10-matning`. | - |
 | Cloud 9 | 49 | AI-verktyg och automatisering för DevOps i utvecklingsflödet. | - |
-| Fullstack 15 | 49 | Att tolka, granska och anpassa AI-genererad kod. | - |
-| Fullstack 19 | 50 | Dokumentation av tekniska alternativ och konsekvenser i samband med databasbeslutet. PR #91. | - |
+| Fullstack 19 | 49 | Att tolka, granska och anpassa AI-genererad kod. | - |
+| (fri post) | 50 | Dokumentation av tekniska alternativ och konsekvenser i samband med databasbeslutet. PR #91. | - |
 
 
 **Siktar på VG:** Nej.
