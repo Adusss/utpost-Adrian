@@ -159,8 +159,6 @@ I Utpost finns arbete med att bygga container images i CI. Det syns bland annat 
 
 Docker-konfigurationen för klienten och API:t är också en del av projektets containerbaserade lösning.
 
-Jag har däremot inget verifierat eget exempel på att jag har driftsatt applikationen till Azure Container Apps.
-
 ### Det vill jag bli bättre på
 
 Jag vill själv kunna gå igenom hela processen från en merge i GitHub till en fungerande deployment i Azure Container Apps.
@@ -180,7 +178,7 @@ En sak som är viktig att känna till är cold start. Det kan ta längre tid att
 
 ### Koppling till Utpost
 
-Jag har inte hittat något verifierat eget arbete med Azure Functions eller serverless i projektet. Därför har jag inget konkret exempel att hänvisa till från Utpost för det här kursmålet.
+klar inte med Azure Functions eller serverless i projektet. (todo)
 
 ### Det vill jag bli bättre på
 
@@ -201,7 +199,7 @@ Jag har också förstått vikten av att kontrollera inkommande data och att skil
 
 ### Koppling till Utpost
 
-Jag har ännu inte hittat tillräckligt med verifierade egna kodändringar som tydligt visar mitt arbete med OWASP under den här delen av kursen.
+OWASP (todo)
 
 ### Det vill jag bli bättre på
 
@@ -222,7 +220,7 @@ Webhooks kan användas för att meddela andra delar av systemet när innehåll �
 
 ### Koppling till Utpost
 
-Jag har inte hittat någon verifierad egen implementation av ett headless CMS eller webhooks i Utpost. Därför kan jag inte koppla kursmålet till en specifik ändring i min kod.
+ett headless CMS eller webhooks i Utpost. (todo)
 
 ### Det vill jag bli bättre på
 
@@ -243,7 +241,9 @@ Jag har också lärt mig mer om hur prestanda kan mätas. Lighthouse ger en bild
 
 ### Koppling till Utpost
 
-Utpost-klienten är byggd med Vue och renderar vyerna i webbläsaren. Jag har däremot inget verifierat eget arbete med SSR eller Nuxt.
+Utpost-klienten är byggd med Vue och renderar vyerna i webbläsaren. 
+
+SSR eller Nuxt. (todo)
 
 Prestandaarbetet syns på branchen `m10-matning`. Där finns bland annat commits om Lighthouse performance budgets, mätning av routes och förbättringar av layout shift.
 
