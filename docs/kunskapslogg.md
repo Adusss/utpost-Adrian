@@ -24,7 +24,7 @@
 | Fullstack 7 | 48 | Prestandaarbete med Lighthouse, performance budgets och förbättringar av layout shift på branchen `m10-matning`. | - |
 | Cloud 9 | 49 | AI-verktyg och automatisering för DevOps i utvecklingsflödet. | - |
 | Fullstack 19 | 49 | Att tolka, granska och anpassa AI-genererad kod. | - |
-| (fri post) | 50 | Dokumentation av tekniska alternativ och konsekvenser i samband med databasbeslutet. PR #91. | - |
+| (fri post) | 50 | Dokumentation av tekniska alternativ och konsekvenser [[Teknisk motivering]](https://github.com/Adusss/utpost-Adrian/blob/main/docs/teknisk-motivering.md) | - |
 
 
 **Siktar på VG:** Nej.
@@ -254,8 +254,25 @@ Jag vill bli bättre på att tolka Lighthouse-resultat och avgöra vilka förbä
 **Siktar på VG:** Nej.
 
 ---
+## Vecka 49 - AI i flödet
+**Kursmål:** Fullstack 19,  Cloud 9
 
-## Vecka 49 - Tekniska beslut
+
+### Vad jag har lärt mig
+Jag har lärt mig hur AI kan användas som stöd i olika delar av utvecklingsprocessen. AI kan granska kod i Pull Requests, hjälpa till att skriva tester och analysera fel i CI.
+
+### Koppling till Utpost
+(todo)
+
+### Det vill jag bli bättre på
+Jag vill bli bättre på att skriva tydliga instruktioner till AI
+
+**Siktar på VG:** Nej.
+
+
+---
+
+## Vecka 50 - Tekniska beslut
 **Kursmål:** Fullstack 19
 
 ### Vad jag har lärt mig
